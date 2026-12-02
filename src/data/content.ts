@@ -1,12 +1,11 @@
 import lash from '../assets/preview/lash-designer.webp'
 import dental from '../assets/preview/dentalClinic.webp'
 import dolce from '../assets/preview/dolceFemme.webp'
-import fernando from '../assets/preview/drFernando.webp'
 import eloyze from '../assets/preview/eloyze.png'
 import portacu from '../assets/preview/portacu.webp'
-import dental1500 from '../assets/preview/dental1500.png'
 import orlandofamily from '../assets/preview/orlandofamily.png'
-
+import paulo from '../assets/preview/paulo.png'
+import danielle from '../assets/preview/danielle.png'
 // Prints de feedback (crie a pasta src/assets/feedback e coloque os arquivos lá)
 import SophiaFeedback from '../assets/Feedback/Sophia.png'
 import eloyzeFeedback from '../assets/Feedback/Eloyze.png'
@@ -124,6 +123,24 @@ export const projects: Project[] = [
     },
   },
   {
+    tag: 'Sistema web',
+    title: 'Danielle nail designer',
+    description:
+      'Professional nail services focused on beauty, elegance, and care, delivering flawless results with attention to every detail.',
+    tech: ['React', 'TypeScript', 'Vite', 'PostgreSQL', 'Supabase'],
+    demoUrl: 'https://danielle-nail.vercel.app/',
+    previewImage: danielle,
+  },
+  {
+    tag: 'Landing Page',
+    title: 'Paulo personal',
+    description:
+      'Personal training focused on your goals, with personalized workouts and dedicated guidance to help you achieve your best results.',
+    tech: ['React', 'TypeScript', 'CSS module'],
+    demoUrl: 'https://personalpaulo.vercel.app/',
+    previewImage: paulo,
+  },
+  {
     tag: 'Web Application',
     title: 'Dental Clinic',
     description:
@@ -140,24 +157,6 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Css3'],
     demoUrl: 'https://dolcefemme.vercel.app/',
     previewImage: dolce,
-  },
-  {
-    tag: 'Landing Page',
-    title: 'Dr. Fernando website',
-    description:
-      'Professional legal services with integrity and dedication. Protecting your rights with trusted legal solutions.',
-    tech: ['React', 'TypeScript', 'Vite'],
-    demoUrl: 'https://projectadvogado.vercel.app/',
-    previewImage: fernando,
-  },
-  {
-    tag: 'Landing Page',
-    title: '1500 Dental',
-    description:
-      'Quality dental care for healthy, confident smiles.',
-    tech: ['React', 'TypeScript', 'Vite'],
-    demoUrl: 'https://1500dental.vercel.app/',
-    previewImage: dental1500,
   },
   {
     tag: 'Landing Page',
