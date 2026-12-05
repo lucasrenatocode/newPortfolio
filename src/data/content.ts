@@ -86,7 +86,7 @@ export const projects: Project[] = [
     description:
       'A booking-focused page for a lash design studio, featuring real service pricing and a clean, feminine visual identity.',
     tech: ['React', 'TypeScript', 'CSS Modules'],
-    demoUrl: 'https://lashsoft.vercel.app/',
+    demoUrl: 'https://sophialash.vercel.app/',
     previewImage: lash,
     feedback: {
       images: [SophiaFeedback],
