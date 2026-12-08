@@ -1,5 +1,4 @@
 import lash from '../assets/preview/lash-designer.webp'
-import dental from '../assets/preview/dentalClinic.webp'
 import dolce from '../assets/preview/dolceFemme.webp'
 import eloyze from '../assets/preview/eloyze.png'
 import portacu from '../assets/preview/portacu.webp'
@@ -10,7 +9,7 @@ import danielle from '../assets/preview/danielle.png'
 import SophiaFeedback from '../assets/Feedback/Sophia.png'
 import eloyzeFeedback from '../assets/Feedback/Eloyze.png'
 import MarcosFeedback from '../assets/Feedback/Marcos.png'
-
+import camilaadv from '../assets/preview/camilaadv.webp'
 export interface Skill {
   name: string
   level: string
@@ -141,13 +140,13 @@ export const projects: Project[] = [
     previewImage: paulo,
   },
   {
-    tag: 'Web Application',
-    title: 'Dental Clinic',
+    tag: 'Landing page',
+    title: 'Camila Soares Advogada',
     description:
-      'An elegant, conversion-focused landing page for a premium aesthetics clinic, with refined motion design and a soft rosé palette.',
+      'An elegant, conversion-focused landing page for a law firm, with refined animations and a sophisticated navy and gold palette.',
     tech: ['React', 'TypeScript', 'Framer Motion'],
-    demoUrl: 'https://odontoviva.vercel.app/',
-    previewImage: dental,
+    demoUrl: 'https://camilaadv.vercel.app/',
+    previewImage: camilaadv,
   },
   {
     tag: 'Web Application',
