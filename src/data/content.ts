@@ -4,13 +4,13 @@ import eloyze from '../assets/preview/eloyze.png'
 import portacu from '../assets/preview/portacu.webp'
 import paulo from '../assets/preview/paulo.png'
 import danielle from '../assets/preview/danielle.png'
-import sari from '../assets/preview/sarilash.webp'
+import sarilash from '../assets/preview/sarilash.webp'
 // Prints de feedback (crie a pasta src/assets/feedback e coloque os arquivos lá)
 import SophiaFeedback from '../assets/Feedback/Sophia.png'
 import eloyzeFeedback from '../assets/Feedback/Eloyze.png'
 import MarcosFeedback from '../assets/Feedback/Marcos.png'
 import camilaadv from '../assets/preview/camilaadv.webp'
-import sarilash from '../assets/Feedback/sari.png'
+import sari from '../assets/Feedback/sari.png'
 export interface Skill {
   name: string
   level: string
@@ -156,9 +156,9 @@ export const projects: Project[] = [
       'Elegant landing page for a lash designer, designed to showcase eyelash extension styles, highlight services and pricing, and attract new clients through a sophisticated, feminine, and responsive design.',
     tech: ['React', 'TypeScript', 'CSS module'],
     demoUrl: 'https://sarilash.vercel.app/',
-    previewImage: sari,
+    previewImage: sarilash,
     feedback: {
-      images: [sarilash],
+      images: [sari],
       clientName: 'Sariele Duarte',
       business: 'Lash Designer',
     },
