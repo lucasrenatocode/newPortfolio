@@ -5,11 +5,13 @@ import portacu from '../assets/preview/portacu.webp'
 import orlandofamily from '../assets/preview/orlandofamily.png'
 import paulo from '../assets/preview/paulo.png'
 import danielle from '../assets/preview/danielle.png'
+import sari from '../assets/preview/sarilash.webp'
 // Prints de feedback (crie a pasta src/assets/feedback e coloque os arquivos lá)
 import SophiaFeedback from '../assets/Feedback/Sophia.png'
 import eloyzeFeedback from '../assets/Feedback/Eloyze.png'
 import MarcosFeedback from '../assets/Feedback/Marcos.png'
 import camilaadv from '../assets/preview/camilaadv.webp'
+import sarilash from '../assets/Feedback/sari.png'
 export interface Skill {
   name: string
   level: string
@@ -149,6 +151,20 @@ export const projects: Project[] = [
     previewImage: camilaadv,
   },
   {
+    tag: 'Landing Page',
+    title: 'Sari Beauty',
+    description:
+      'Elegant landing page for a lash designer, designed to showcase eyelash extension styles, highlight services and pricing, and attract new clients through a sophisticated, feminine, and responsive design.',
+    tech: ['React', 'TypeScript', 'CSS module'],
+    demoUrl: 'https://sarilash.vercel.app/',
+    previewImage: sari,
+    feedback: {
+      images: [sarilash],
+      clientName: 'Sariele Duarte',
+      business: 'Lash Designer',
+    },
+  },
+  {
     tag: 'Web Application',
     title: 'Dolce Femme',
     description:
@@ -156,15 +172,6 @@ export const projects: Project[] = [
     tech: ['React', 'TypeScript', 'Css3'],
     demoUrl: 'https://dolcefemme.vercel.app/',
     previewImage: dolce,
-  },
-  {
-    tag: 'Landing Page',
-    title: 'Orlando Family Dental',
-    description:
-      'Your smile deserves expert care and personalized dental solutions.',
-    tech: ['React', 'TypeScript'],
-    demoUrl: 'https://orlandofamily.vercel.app/',
-    previewImage: orlandofamily,
   },
 ]
 
